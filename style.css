@@ -1,0 +1,227 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing:border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+body{
+    background-color:rgb(224, 194, 217);
+}
+header{
+    position:fixed;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    padding: 20px 100px;
+    
+}
+.logo{
+    font-size: 15px;
+    color:rgb(194, 198, 210);
+    font-weight: 600;
+    text-decoration: none;
+    background-color: #00b;
+    border-radius: 10px;
+    padding: 5px;
+}
+.navbar {
+    display:flex;
+    gap: 30px; /* a distance between home about*/
+}
+.navbar a {
+    font-size: 18px;
+    text-decoration: none;
+    color: #ac0590;
+    transition: 0.3s;
+    
+}
+.navbar a:hover,
+.navbar a:active{
+    color: rgb(71, 190, 249);
+}
+.page1 {
+    padding: 60px;
+
+}
+section{
+    display:flex;
+    align-items:flex-start;
+    gap:40px;
+    padding: 50px 60px;
+}
+.img{
+    display: block;
+    float:left;
+    margin: 40px 30px 40px 60px;
+    width:250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius:50%;
+    border: 4px solid rgb(65, 166, 237);
+    box-shadow:0 0 15px rgb(15, 223, 241, 0.5);
+    transition:transform 0.4s ease, box-shadow 0.4s ease;
+}
+.img:hover {
+    transform:scale(1.1);
+    box-shadow: 0 0 25px rgb(red, green, blue)
+}
+.p2{
+    display:flex;
+    align-items:flex-start;
+    justify-content:space-between ;
+    gap:40px;
+    padding: 50px 60px;
+}
+.h11{
+    margin-left: 220px;
+    margin-right: 380px;
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+    color:#0f28d0;
+    font-family: Arial, sans-serif;
+}
+
+.page {
+  display: flex;
+  margin-left: 170px;
+  justify-content: space-between; /* يخلي المسافة بينهم */
+  align-items: flex-start;        /* الصور والفقرات يبدأوا من فوق */
+  gap: 150px;                      /* مسافة إضافية بين العناصر */
+  text-align: center;             /* يخلي النص تحت الصورة في الوسط */
+}
+
+.item {
+  display: flex;
+  flex-direction: column;  /* باش الصورة فوق والنص تحت */
+  align-items: center;     /* باش النص يكون وسط الصورة */
+  max-width: 200px;        /* عرض مناسب */
+}
+
+.img1 {
+  width: 250px;
+  height: 250px;
+  margin-bottom: 30px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid rgb(65, 166, 237);
+  box-shadow: 0 0 15px rgba(15, 223, 241, 0.5);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.img1:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px rgba(65, 166, 237, 0.8);
+}
+.home-content .btn-box{
+    width: 345px;
+    height: 50px;
+    justify-content: space-between;
+    display: flex;
+}
+.btn-box{
+    margin-left: 70px;
+}
+.btn-box a {
+    display:inline-flex ;
+    justify-content: center;
+    align-items: center;
+    gap:40px;
+    margin-top: 40px;
+    width: 150px;
+    height: 100%;
+    background: #00abf0;
+    border: 2px solid #00abf0;
+    border-radius: 8px;
+    font-size: 19px;
+    color: #081b29;
+    text-decoration: none;
+    font-weight:600;
+    letter-spacing: 1px;
+    z-index: 1;
+    overflow: hidden;
+    transition: .5s;
+    padding: 12px 24px;
+    margin-right: 100px;
+}
+.btn-box a:nth-child(2) {
+    background-color: transparent;
+    color:#00abf0;
+}
+.btn-box a:nth-child(2)::before {
+    background:#00abf0;
+}
+
+.btn-box a:nth-child(2):hover {
+    color:#081b29;
+    background: #00abf0;
+}
+.btn-box a::before{
+    content: '';
+    position:absolute;
+    top:0;
+    width: 0;
+    left: 0;
+    background-color: #081b29;
+    height: 100%;
+    z-index: -1;
+    transition: .5s;
+}
+.page1 h2{
+    text-align: center;
+    font-size: 21px;
+    color:#2c3e50 ;
+    margin-bottom: 10px;}
+       .page1  p{
+        font-size: 18px;
+        line-height: 1.6;
+        text-align: center;
+        font-family:Arial, sans-serif;
+       }
+       .page1 h1{ text-align: center;
+              font-size: 28px;
+         margin-bottom: 10px;
+         margin-right: 50px;
+         color: #0f28d0;
+         font-family: 'Times New Roman', Times, serif;
+
+       }
+
+.btn{
+     display:inline-flex ;
+    justify-content: center;
+    align-items: center;
+    gap:40px;
+    margin-top: 40px;
+    width: 190px;
+    height: 40%;
+    background: #00abf0;
+    border: 1px solid #00abf0;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #081b29;
+    text-decoration: none;
+    font-weight:600;
+    letter-spacing: 0.2px;
+    z-index: 1;
+    overflow: hidden;
+    transition: .5s;
+    padding: 12px 24px;
+
+}
+       .page5  {
+        font-size: 18px;
+        line-height: 1.6;
+        text-align: center;
+        font-family:Arial, sans-serif;
+       }
+       .page5 h3{ text-align: center;
+        font-size: 28px;
+         margin-bottom: 10px;
+         margin-right: 50px;
+         color: #0f28d0;
+         font-family: 'Times New Roman', Times, serif;
+
+       }
